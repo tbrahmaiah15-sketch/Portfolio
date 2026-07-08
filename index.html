@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Brahmaiah Tammisetty | Senior DevOps, Cloud & SRE Engineer</title>
+    <meta name="description" content="Professional portfolio of Brahmaiah Tammisetty, a Senior DevOps, Cloud, Kubernetes, and OpenShift Engineer with 6.5+ years of experience administering enterprise cloud environments.">
+    <meta name="keywords" content="DevOps Engineer, Cloud Engineer, Kubernetes, OpenShift, Terraform, AWS, Site Reliability Engineering, ArgoCD, Ansible, Docker, CI/CD, Groovy, Python">
+    <meta name="author" content="Brahmaiah Tammisetty">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Brahmaiah Tammisetty | Senior DevOps, Cloud & SRE Engineer">
+    <meta property="og:description" content="6.5+ years of enterprise experience automating infrastructure, managing Kubernetes/OpenShift clusters, and developing deployment pipelines.">
+    <meta property="og:image" content="https://unsplash.com/photos/gcs4W9T5UBo/download">
+    <meta property="og:url" content="https://brahmaiah.devops">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Brahmaiah Tammisetty | Senior DevOps, Cloud & SRE Engineer">
+    <meta name="twitter:description" content="Enterprise Cloud Infrastructure & GitOps Automation specialist.">
+    
+    <!-- Lucide Icons Library -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Schema Markup JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Brahmaiah Tammisetty",
+      "jobTitle": "Senior DevOps & Cloud Engineer",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hyderabad",
+        "addressCountry": "India"
+      },
+      "email": "tbrahmaiah15@gmail.com",
+      "telephone": "+91-9063659087",
+      "url": "https://brahmaiah.devops",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "JNTU Kakinada"
+      },
+      "knowsAbout": ["DevOps", "AWS", "Kubernetes", "OpenShift", "Terraform", "Ansible", "GitOps", "Argo CD", "Jenkins", "SRE"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Background Particle Canvas & Glowing Elements -->
+    <div class="background-wrapper">
+        <canvas id="particle-canvas" class="particle-canvas"></canvas>
+        <div class="grid-overlay"></div>
+        <div class="radial-glow"></div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-box">BT</div>
+                <div class="logo-text">Brahmaiah<span>.devops</span></div>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="Brahmaiah_DevOps_CV%20(2).pdf" target="_blank" class="btn btn-outline btn-sm" id="nav-resume-btn" download="Brahmaiah_DevOps_CV.pdf">
+                    <i data-lucide="download"></i> Download Resume
+                </a>
+                <button class="mobile-nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="status-pulse"></span> Available for DevOps Opportunities
+                </div>
+                <h1 class="hero-title">
+                    <span>BRAHMAIAH TAMMISETTY</span>
+                </h1>
+                <div class="hero-subtitle">
+                    <span id="typing-text">Senior DevOps Engineer</span><span class="typing-cursor"></span>
+                </div>
+                <p class="hero-description">
+                    Professional DevOps Engineer with 6.5+ years of experience designing scalable cloud infrastructure, automating deployments, managing Kubernetes/OpenShift platforms, and building enterprise-grade CI/CD pipelines.
+                </p>
+                <div class="hero-buttons">
+                    <a href="Brahmaiah_DevOps_CV%20(2).pdf" target="_blank" class="btn btn-primary" download="Brahmaiah_DevOps_CV.pdf">
+                        <i data-lucide="file-text"></i> Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i data-lucide="layout-grid"></i> View Projects
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Visual Area -->
+            <div class="hero-visual">
+                <div class="floating-center-orb"></div>
+                <div class="profile-avatar-container">
+                    <img src="profile_photo.jpg" alt="Brahmaiah Tammisetty" class="profile-avatar-img" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">profile summary</span>
+                <h2 class="section-title">Architecting Cloud Native Pipelines</h2>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-num" data-val="6.5">0</div>
+                        <div class="stat-label">Years IT Experience</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" data-val="5">0</div>
+                        <div class="stat-label">Years DevOps/SRE Focus</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" data-val="20">0</div>
+                        <div class="stat-label">Enterprise Integrations</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num" data-val="100">0</div>
+                        <div class="stat-label">Automated Deployments</div>
+                    </div>
+                </div>
+                
+                <div class="glass-card">
+                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">SRE & Infrastructure Automation Specialist</h3>
+                    <p class="about-summary-text">
+                        DevOps Engineer specializing in container orchestrations, hybrid clouds, infrastructure provisioning, and continuous deployments. Adept at managing large Kubernetes and Red Hat OpenShift platform lifecycles, establishing security controls (RBAC, Trivy scans), and deploying highly reliable architectures on AWS. I help organizations scale by eliminating operational bottlenecks.
+                    </p>
+                    <div class="highlight-badges">
+                        <span class="highlight-badge">Cloud Infrastructure</span>
+                        <span class="highlight-badge">DevOps Automation</span>
+                        <span class="highlight-badge">Site Reliability</span>
+                        <span class="highlight-badge">Platform Engineering</span>
+                        <span class="highlight-badge">GitOps (ArgoCD)</span>
+                        <span class="highlight-badge">Infrastructure as Code (IaC)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">professional journey</span>
+                <h2 class="section-title">Employment History</h2>
+                <p class="section-subtitle">A record of enterprise roles, platforms managed, and technical outcomes.</p>
+            </div>
+            
+            <div class="timeline-container">
+                <!-- Job 1 -->
+                <div class="timeline-card glass-card">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-header">
+                        <div>
+                            <h3 class="timeline-role-title">DevOps Engineer | Site Reliability Engineer</h3>
+                            <div class="timeline-org"><i data-lucide="building-2"></i> Sincera Technology India Pvt Ltd</div>
+                        </div>
+                        <span class="timeline-date-tag">May 2023 – Mar 2026</span>
+                    </div>
+                    <ul class="timeline-details-list">
+                        <li>Administered enterprise OpenShift environments, ensuring platform stability through cluster lifecycle management, system upgrades, capacity expansion, and routine maintenance.</li>
+                        <li>Designed automated deployment workflows using Terraform, Ansible, Jenkins, Helm, Python, and Groovy, minimizing manual effort while improving deployment consistency.</li>
+                        <li>Established GitOps-based deployment practices with Argo CD, enabling version-controlled application releases across multiple environments.</li>
+                        <li>Integrated artifact repositories and middleware components, including Harbor, Nexus, JFrog Artifactory, MongoDB, RabbitMQ, WSO2, and SonarQube, into automated delivery pipelines.</li>
+                        <li>Implemented backup and recovery strategies using TrilioVault to strengthen platform resilience and support business continuity objectives.</li>
+                        <li>Enhanced platform security by implementing RBAC, container image scanning with Trivy, SSL/TLS configuration, and Kubernetes security controls.</li>
+                    </ul>
+                </div>
+                
+                <!-- Job 2 -->
+                <div class="timeline-card glass-card">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-header">
+                        <div>
+                            <h3 class="timeline-role-title">DevOps Engineer</h3>
+                            <div class="timeline-org"><i data-lucide="building-2"></i> Capgemini Technology Services</div>
+                        </div>
+                        <span class="timeline-date-tag">Mar 2022 – Feb 2023</span>
+                    </div>
+                    <ul class="timeline-details-list">
+                        <li>Managed AWS-based container platforms running on Amazon EKS and supported production deployment activities.</li>
+                        <li>Automated cloud infrastructure provisioning and configuration management using Terraform and Ansible to improve environment consistency.</li>
+                        <li>Built and maintained CI/CD pipelines with Jenkins, integrating Git repositories, Docker, Nexus, and SonarQube to streamline software delivery.</li>
+                        <li>Supported AWS infrastructure services, including EC2, IAM, VPC, RDS, Lambda, ELB, Auto Scaling, and S3 as part of day-to-day cloud operations.</li>
+                        <li>Implemented monitoring solutions using Grafana, Dynatrace, and Amazon CloudWatch to improve infrastructure visibility and operational monitoring.</li>
+                    </ul>
+                </div>
+                
+                <!-- Job 3 -->
+                <div class="timeline-card glass-card">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-header">
+                        <div>
+                            <h3 class="timeline-role-title">Junior DevOps Engineer</h3>
+                            <div class="timeline-org"><i data-lucide="building-2"></i> Diligent SCM Solutions</div>
+                        </div>
+                        <span class="timeline-date-tag">Apr 2019 – Oct 2021</span>
+                    </div>
+                    <ul class="timeline-details-list">
+                        <li>Developed and supported automated CI/CD workflows using Jenkins, Maven, Git, Docker, and Nexus to improve application delivery.</li>
+                        <li>Assisted in containerizing applications using Docker and supported deployment on Kubernetes environments.</li>
+                        <li>Automated deployment activities with Ansible across development, testing, and production environments to improve operational efficiency.</li>
+                        <li>Configured AWS networking components, including VPCs, subnets, route tables, NAT Gateways, security groups, and load balancers for application hosting.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">technical skills</span>
+                <h2 class="section-title">Technical Competency</h2>
+                <p class="section-subtitle">Filter skills by category to view detailed operational expertise.</p>
+            </div>
+            
+            <div class="skills-tab-filters">
+                <button class="filter-tab active" data-filter="all">All Skills</button>
+                <button class="filter-tab" data-filter="cloud">Cloud / Platforms</button>
+                <button class="filter-tab" data-filter="containers">Containers</button>
+                <button class="filter-tab" data-filter="iac">IaC & Automation</button>
+                <button class="filter-tab" data-filter="cicd">CI/CD & GitOps</button>
+                <button class="filter-tab" data-filter="monitoring">Observability</button>
+                <button class="filter-tab" data-filter="security">Security</button>
+            </div>
+            
+            <div class="skills-wrapper-grid" id="skills-wrapper-grid">
+                <!-- AWS -->
+                <div class="skill-visual-card" data-cat="cloud">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="cloud"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">AWS Cloud Suite</h3>
+                            <div class="skill-subtitle-cat">Cloud Computing</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">EC2</span>
+                        <span class="skill-inline-tag">EKS</span>
+                        <span class="skill-inline-tag">VPC</span>
+                        <span class="skill-inline-tag">IAM</span>
+                        <span class="skill-inline-tag">S3</span>
+                        <span class="skill-inline-tag">Lambda</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>90%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="90%"></div></div>
+                    </div>
+                </div>
+                
+                <!-- Kubernetes & OpenShift -->
+                <div class="skill-visual-card" data-cat="containers">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="box"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">Orchestrations</h3>
+                            <div class="skill-subtitle-cat">Kubernetes & OpenShift</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">OCP3/OCP4</span>
+                        <span class="skill-inline-tag">K8s</span>
+                        <span class="skill-inline-tag">Docker</span>
+                        <span class="skill-inline-tag">Helm</span>
+                        <span class="skill-inline-tag">CRI-O</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>95%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="95%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Terraform & Ansible -->
+                <div class="skill-visual-card" data-cat="iac">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="cpu"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">IaC Automation</h3>
+                            <div class="skill-subtitle-cat">Infrastructure configuration</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">Terraform</span>
+                        <span class="skill-inline-tag">Ansible</span>
+                        <span class="skill-inline-tag">YAML</span>
+                        <span class="skill-inline-tag">Shell</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>92%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="92%"></div></div>
+                    </div>
+                </div>
+
+                <!-- GitOps / CD -->
+                <div class="skill-visual-card" data-cat="cicd">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="git-merge"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">GitOps & Delivery</h3>
+                            <div class="skill-subtitle-cat">Argo CD & Versioning</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">Argo CD</span>
+                        <span class="skill-inline-tag">Git</span>
+                        <span class="skill-inline-tag">GitOps</span>
+                        <span class="skill-inline-tag">Harbor</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>90%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="90%"></div></div>
+                    </div>
+                </div>
+
+                <!-- CI/CD Pipelines -->
+                <div class="skill-visual-card" data-cat="cicd">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="layers"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">CI/CD Pipelines</h3>
+                            <div class="skill-subtitle-cat">Integration pipelines</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">Jenkins</span>
+                        <span class="skill-inline-tag">GitLab CI</span>
+                        <span class="skill-inline-tag">GitHub</span>
+                        <span class="skill-inline-tag">Maven</span>
+                        <span class="skill-inline-tag">SonarQube</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>92%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="92%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Monitoring & Logs -->
+                <div class="skill-visual-card" data-cat="monitoring">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="activity"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">Observability</h3>
+                            <div class="skill-subtitle-cat">SRE Logs & Metrics</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">Grafana</span>
+                        <span class="skill-inline-tag">Prometheus</span>
+                        <span class="skill-inline-tag">Dynatrace</span>
+                        <span class="skill-inline-tag">CloudWatch</span>
+                        <span class="skill-inline-tag">ELK Stack</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>87%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="87%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Security / DevSecOps -->
+                <div class="skill-visual-card" data-cat="security">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="shield-check"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">DevSecOps</h3>
+                            <div class="skill-subtitle-cat">Security & Policies</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">RBAC</span>
+                        <span class="skill-inline-tag">HashiCorp Vault</span>
+                        <span class="skill-inline-tag">Trivy</span>
+                        <span class="skill-inline-tag">SSL/TLS</span>
+                        <span class="skill-inline-tag">Network Policies</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>88%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="88%"></div></div>
+                    </div>
+                </div>
+
+                <!-- Operating Systems & Coding -->
+                <div class="skill-visual-card" data-cat="cloud">
+                    <div class="skill-card-top">
+                        <div class="skill-avatar-icon"><i data-lucide="terminal"></i></div>
+                        <div class="skill-card-labels">
+                            <h3 class="skill-title-txt">Scripting & Coding</h3>
+                            <div class="skill-subtitle-cat">Languages & Operating Systems</div>
+                        </div>
+                    </div>
+                    <div class="skill-inline-tags">
+                        <span class="skill-inline-tag">Python</span>
+                        <span class="skill-inline-tag">Groovy</span>
+                        <span class="skill-inline-tag">Bash Shell</span>
+                        <span class="skill-inline-tag">Linux</span>
+                        <span class="skill-inline-tag">Windows</span>
+                    </div>
+                    <div class="skill-bar-metrics">
+                        <div class="skill-bar-legend"><span>Scale</span><span>82%</span></div>
+                        <div class="skill-bar-track"><div class="skill-bar-fill-indicator" data-width="82%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">technical solutions</span>
+                <h2 class="section-title">Case Studies & Deployments</h2>
+                <p class="section-subtitle">Real-world setups automated and deployed in cluster environments.</p>
+            </div>
+            
+            <div class="projects-gallery-grid">
+                <!-- Project 1 -->
+                <div class="project-item-card">
+                    <div class="project-cover-placeholder">
+                        <i data-lucide="layers" class="project-icon-indicator"></i>
+                    </div>
+                    <div class="project-card-details">
+                        <h3 class="project-title-link">Enterprise Kubernetes Platform</h3>
+                        <p class="project-desc-txt">Designed and scaled highly available, secure Red Hat OpenShift cluster structures incorporating backup and recovery strategies with TrilioVault.</p>
+                        <div class="project-tags-list">
+                            <span class="project-tag-item">OpenShift</span>
+                            <span class="project-tag-item">TrilioVault</span>
+                            <span class="project-tag-item">CRI-O</span>
+                            <span class="project-tag-item">RBAC</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="github"></i> Source</a>
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-item-card">
+                    <div class="project-cover-placeholder">
+                        <i data-lucide="cpu" class="project-icon-indicator"></i>
+                    </div>
+                    <div class="project-card-details">
+                        <h3 class="project-title-link">AWS Infrastructure Automation</h3>
+                        <p class="project-desc-txt">Automated provisioning and configuration management of multi-tier cloud networking components on AWS (VPC, subnets, ELBs, RDS, and Route 53).</p>
+                        <div class="project-tags-list">
+                            <span class="project-tag-item">Terraform</span>
+                            <span class="project-tag-item">Ansible</span>
+                            <span class="project-tag-item">AWS VPC</span>
+                            <span class="project-tag-item">EC2</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="github"></i> Source</a>
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-item-card">
+                    <div class="project-cover-placeholder">
+                        <i data-lucide="git-merge" class="project-icon-indicator"></i>
+                    </div>
+                    <div class="project-card-details">
+                        <h3 class="project-title-link">GitOps Deployment Platform</h3>
+                        <p class="project-desc-txt">Established GitOps workflow frameworks using Argo CD to manage declarative container configuration setups across multiple environment targets.</p>
+                        <div class="project-tags-list">
+                            <span class="project-tag-item">Argo CD</span>
+                            <span class="project-tag-item">Kubernetes</span>
+                            <span class="project-tag-item">Git</span>
+                            <span class="project-tag-item">Helm</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="github"></i> Source</a>
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-item-card">
+                    <div class="project-cover-placeholder">
+                        <i data-lucide="layers" class="project-icon-indicator"></i>
+                    </div>
+                    <div class="project-card-details">
+                        <h3 class="project-title-link">CI/CD Automation Pipeline</h3>
+                        <p class="project-desc-txt">Engineered multi-branch deployment delivery workflows integrating GitLab CI, Jenkins, Harbor registry, SonarQube, and Maven build blocks.</p>
+                        <div class="project-tags-list">
+                            <span class="project-tag-item">Jenkins</span>
+                            <span class="project-tag-item">GitLab CI</span>
+                            <span class="project-tag-item">Harbor</span>
+                            <span class="project-tag-item">SonarQube</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="github"></i> Source</a>
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-item-card">
+                    <div class="project-cover-placeholder">
+                        <i data-lucide="line-chart" class="project-icon-indicator"></i>
+                    </div>
+                    <div class="project-card-details">
+                        <h3 class="project-title-link">Monitoring & Observability</h3>
+                        <p class="project-desc-txt">Implemented comprehensive alert dashboard structures using Prometheus, Grafana, Dynatrace, Alertmanager, and CloudWatch metrics.</p>
+                        <div class="project-tags-list">
+                            <span class="project-tag-item">Prometheus</span>
+                            <span class="project-tag-item">Grafana</span>
+                            <span class="project-tag-item">Alertmanager</span>
+                            <span class="project-tag-item">Dynatrace</span>
+                        </div>
+                        <div class="project-card-actions">
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="github"></i> Source</a>
+                            <a href="https://github.com" target="_blank" class="project-action-link"><i data-lucide="external-link"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Counters Section -->
+    <section class="section" id="achievements">
+        <div class="container">
+            <div class="section-header text-center" style="margin-bottom: 50px;">
+                <span class="section-tag">achievements</span>
+                <h2 class="section-title">Milestones & Metrics</h2>
+            </div>
+            
+            <div class="achievements-grid-counters">
+                <div class="counter-item-card">
+                    <div class="counter-metrics-num" data-target="40" data-suffix="%">0</div>
+                    <div class="counter-metric-label">Deployment Effort Reduced</div>
+                </div>
+                <div class="counter-item-card">
+                    <div class="counter-metrics-num" data-target="100" data-suffix="+">0</div>
+                    <div class="counter-metric-label">Production Deployments</div>
+                </div>
+                <div class="counter-item-card">
+                    <div class="counter-metrics-num" data-target="20" data-suffix="+">0</div>
+                    <div class="counter-metric-label">Enterprise Projects</div>
+                </div>
+                <div class="counter-item-card">
+                    <div class="counter-metrics-num" data-target="6.5" data-suffix="" data-decimals="1">0</div>
+                    <div class="counter-metric-label">Years Professional Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">credentials</span>
+                <h2 class="section-title">Professional Certifications</h2>
+            </div>
+            
+            <div class="certifications-cards-grid">
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="cloud"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>AWS Certified</h3>
+                        <p>Amazon Web Services</p>
+                    </div>
+                </div>
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="code-2"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>HashiCorp Terraform</h3>
+                        <p>Infrastructure as Code</p>
+                    </div>
+                </div>
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="box"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>Docker Certified</h3>
+                        <p>Container Containerization</p>
+                    </div>
+                </div>
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="terminal"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>Kubernetes Administrator</h3>
+                        <p>Cloud Native Computing (CNCF)</p>
+                    </div>
+                </div>
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="cpu"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>DevOps Professional</h3>
+                        <p>Automation Architect</p>
+                    </div>
+                </div>
+                <div class="cert-item-card">
+                    <div class="cert-badge-wrapper"><i data-lucide="layers"></i></div>
+                    <div class="cert-meta-info">
+                        <h3>Red Hat OpenShift</h3>
+                        <p>Enterprise Platform Admin</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden frame to help with direct PDF generation -->
+    <iframe id="resume-preview-frame" style="display: none;"></iframe>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">handshake</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Establish a connection for consultation, deployments, or opportunities.</p>
+            </div>
+            
+            <div class="glass-card contact-container-grid">
+                <div class="contact-meta-cards">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px;">Contact Terminals</h3>
+                    
+                    <div class="contact-detail-row">
+                        <div class="contact-icon-box-wrapper"><i data-lucide="mail"></i></div>
+                        <div class="contact-meta-labels">
+                            <h4>Email Endpoint</h4>
+                            <p><a href="mailto:tbrahmaiah15@gmail.com">tbrahmaiah15@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-row">
+                        <div class="contact-icon-box-wrapper"><i data-lucide="phone"></i></div>
+                        <div class="contact-meta-labels">
+                            <h4>Mobile Network</h4>
+                            <p>+91-9063659087</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail-row">
+                        <div class="contact-icon-box-wrapper"><i data-lucide="map-pin"></i></div>
+                        <div class="contact-meta-labels">
+                            <h4>Coordinates</h4>
+                            <p>Hyderabad, India</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 20px;">
+                        <h4 style="font-size: 0.8rem; font-family: var(--font-mono); color: var(--text-muted); text-transform: uppercase; margin-bottom: 12px;">Social API endpoints</h4>
+                        <div class="socials-list-row">
+                            <a href="https://linkedin.com" target="_blank" class="social-brand-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="https://github.com" target="_blank" class="social-brand-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-interactive-form" id="contact-form" onsubmit="event.preventDefault(); alert('Transmission Successful. Simulated connection established.');">
+                    <div class="form-inputs-dual-row">
+                        <div class="form-field-unit">
+                            <label for="usr-name">Identifier (Name)</label>
+                            <input type="text" id="usr-name" class="form-input-element" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-field-unit">
+                            <label for="usr-email">Callback (Email)</label>
+                            <input type="email" id="usr-email" class="form-input-element" placeholder="yourname@domain.com" required>
+                        </div>
+                    </div>
+                    <div class="form-field-unit">
+                        <label for="usr-subject">Subject Header</label>
+                        <input type="text" id="usr-subject" class="form-input-element" placeholder="Infrastructure, Cloud Migration, Hiring..." required>
+                    </div>
+                    <div class="form-field-unit">
+                        <label for="usr-message">Payload (Message)</label>
+                        <textarea id="usr-message" class="form-input-element" placeholder="Transmission content goes here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" style="margin-top: 10px;">
+                        <i data-lucide="send"></i> Send Transmission
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner-wrapper">
+            <div class="footer-logo-row">
+                <div class="logo-box">BT</div>
+                <span>Brahmaiah Tammisetty</span>
+            </div>
+            <span class="footer-copy-text">© 2026. All nodes operational. Developed using vanilla components.</span>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="btn-back-to-top" id="btn-back-to-top" aria-label="Back to Top"><i data-lucide="arrow-up"></i></a>
+
+    <!-- Print Container (Hidden on screen, populated dynamically on export trigger) -->
+    <div id="print-container"></div>
+
+    <!-- Script Entrypoint -->
+    <script src="script.js"></script>
+</body>
+</html>
